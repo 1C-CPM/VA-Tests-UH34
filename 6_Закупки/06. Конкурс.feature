@@ -1,7 +1,7 @@
 ﻿#language: ru
 @tree
 
-@UH33_Purchases
+@UH34_Purchases
 
 Функционал: 06. Конкурс [от спз до пту]
 

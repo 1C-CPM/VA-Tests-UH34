@@ -1,7 +1,7 @@
 ﻿#language: ru
 @tree
 
-@UH33_Purchases
+@UH34_Purchases
 
 Функционал: 11. Запрос котировок [от спз до пту]: НДС сверху
 
